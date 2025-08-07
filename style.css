@@ -1,0 +1,24 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+.info {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(230, 230, 255, 0.85); /* Tom de roxo claro */
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  pointer-events: none;
+  text-shadow: 0 0 10px rgba(255, 255, 100, 0.8); /* amarelo suave */
+}
